@@ -16,6 +16,7 @@ When click the link,you can see the below page.Then select your operating system
 ![image](https://user-images.githubusercontent.com/107027513/200615179-b55ad938-3684-4c9d-886c-11c2d691c387.png)
 
 **1.4.The Below popup window will be occurred after clicked the "next" button.**
+
 You have to deselect the "Add Anaconda3 to my PATH environment variable" option.(not recommended by Anaconda)
 
 ![image](https://user-images.githubusercontent.com/107027513/200615599-7c93f437-1b81-4584-9bbf-758eacf4fd65.png)
