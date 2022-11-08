@@ -27,11 +27,13 @@ Anaconda recommends update after start, if you have internet connection.
 
 ![image](https://user-images.githubusercontent.com/107027513/200626225-d66ec201-7c15-4e19-8bc9-8691dd487fbb.png)
 
-1.6.The Below popup window will be occurred,if you click the "Yes" button.
+**1.6.The Below popup window will be occurred,if you click the "Yes" button.**
 
 ![image](https://user-images.githubusercontent.com/107027513/200626552-7d4ed8f7-4ef9-4f5e-af53-046527d3208d.png)
 
-1.7.If you click the "Up date now" button,the Anaconda Navigator will be closed and  the update will be started at the background.
+**1.7.If you click the "Up date now" button,the Anaconda Navigator will be closed and  the update will be started at the background.**
+
+The Below popup window will be occurred,when the update finish
 
 ![image](https://user-images.githubusercontent.com/107027513/200627129-165dfc78-9f33-4ca0-bfce-23432b656727.png)
 
