@@ -37,6 +37,9 @@ You click launch button for Spyder and Spyder
 
 ![image](https://user-images.githubusercontent.com/107027513/200630365-9246fc34-8a5b-4cb3-a9ac-5e790965c0c9.png)
 
+![image](https://user-images.githubusercontent.com/107027513/200630810-24048ddf-e569-4bec-8077-5a318c0b5a8e.png)
+
+
 
 
 
