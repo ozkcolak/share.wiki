@@ -1,4 +1,17 @@
 
+
+_**"The world’s most popular open-source Python distribution platform"**_
+This is slogan at Anaconda home page.
+
+_"Anaconda is a distribution of the Python and R programming languages for scientific computing, that aims to simplify package management and deployment. The distribution includes data-science packages suitable for Windows, Linux, and macOS."_
+This description from Wikipedia ( You can read full description about Anaconda which is written at [Wikipedia](https://en.wikipedia.org/wiki/Anaconda_(Python_distribution)))
+
+I using Anaconda for **Data Science**.Because Anaconda simplify package management about Python.
+When you struggle with data,you understand what I mean :)
+
+
+
+
 **1.1.You can download Anaconda from the link below**
 
 ***
