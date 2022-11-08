@@ -27,7 +27,7 @@ Anaconda recommends update after start, if you have internet connection.
 
 ![image](https://user-images.githubusercontent.com/107027513/200626225-d66ec201-7c15-4e19-8bc9-8691dd487fbb.png)
 
-1.6.The Below popup window will be occurred,if you click 
+1.6.The Below popup window will be occurred,if you click the "Yes" button.
 
 ![image](https://user-images.githubusercontent.com/107027513/200626552-7d4ed8f7-4ef9-4f5e-af53-046527d3208d.png)
 
