@@ -4,7 +4,7 @@ Today,I want share with you how can you solve **"Spyder update takes forever"** 
 
 **1.Step:** Download Anacoda
 
-![image](https://user-images.githubusercontent.com/107027513/200611246-dfb467cd-f544-47f3-ab9a-62b66bba741c.png)
+
 
 
 You download Anaconda then Anaconda Nevigator offer updates,then you click and updated Anaconda.
