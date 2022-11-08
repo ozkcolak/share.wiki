@@ -10,7 +10,7 @@ Today,I want share with you how can you solve **"Spyder update takes forever"** 
 You download Anaconda then Anaconda Nevigator offer updates,then you click and updated Anaconda.
 What hapen at the next?
 
-![image](https://user-images.githubusercontent.com/107027513/200615179-b55ad938-3684-4c9d-886c-11c2d691c387.png)
+
 
 
 You click launch button for Spyder and Spyder
