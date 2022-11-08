@@ -1,5 +1,5 @@
 
-**1.1 You can download Anaconda from the link below**
+**1.1.You can download Anaconda from the link below**
 
 [Anaconda download](https://www.anaconda.com/products/distribution)
 
@@ -11,6 +11,9 @@ When click the link,you can see the below page.Then select your operating system
 
 ![image](https://user-images.githubusercontent.com/107027513/200611246-dfb467cd-f544-47f3-ab9a-62b66bba741c.png)
 
+**1.3.You need click the downloaded setup file for start setup and select the option like below.**
+
+![image](https://user-images.githubusercontent.com/107027513/200615179-b55ad938-3684-4c9d-886c-11c2d691c387.png)
 
 
 
