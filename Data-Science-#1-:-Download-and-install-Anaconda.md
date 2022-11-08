@@ -21,6 +21,14 @@ You have to deselect the "Add Anaconda3 to my PATH environment variable" option.
 
 ![image](https://user-images.githubusercontent.com/107027513/200615599-7c93f437-1b81-4584-9bbf-758eacf4fd65.png)
 
+**1.5.You did it.You have an Anaconda finally**
+
+Anaconda recommends update after start if you have internet connection.
+
+![image](https://user-images.githubusercontent.com/107027513/200626225-d66ec201-7c15-4e19-8bc9-8691dd487fbb.png)
+
+
+
 
 
 
